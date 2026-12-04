@@ -2,30 +2,30 @@
 
 | Metric | Value |
 |---|---|
-| Mentions extracted from videos and articles | 537 |
-| Distinct place names | 269 |
-| **Places in dataset** | **194** |
-| From OSM | 95 (with social evidence: 21) |
-| Newly discovered | 99 |
-| Location: osm / exact / landmark / area | 95 / 5 / 42 / 52 |
-| Unresolved (1 mention, no location) | 149 |
+| Mentions extracted from videos and articles | 587 |
+| Distinct place names | 291 |
+| **Places in dataset** | **204** |
+| From OSM | 95 (with social evidence: 15) |
+| Newly discovered | 109 |
+| Location: osm / exact / landmark / area | 95 / 2 / 39 / 68 |
+| Unresolved (1 mention, no location) | 167 |
 
 ## Most-mentioned places
 
 | # | Place | Origin | Location | Sources | Video views |
 |---|---|---|---|---|---|
-| 1 | Bakmi Piring | discovered | area | 10 | 436,350 |
-| 2 | Little Salt Bread | osm | osm | 9 | 616,885 |
-| 3 | Mack's Creamery | osm | osm | 9 | 469,320 |
-| 4 | Filosofi Kopi | discovered | area | 9 | 311,103 |
-| 5 | Artirasa | discovered | area | 8 | 1,306,519 |
-| 6 | OO Donut | discovered | area | 8 | 643,272 |
-| 7 | Mie Ayam Baso Dondon | discovered | landmark | 8 | 621,123 |
-| 8 | Uma Oma Cafe | discovered | area | 8 | 589,240 |
-| 9 | Butter Baby | osm | osm | 8 | 436,742 |
-| 10 | Sarang Semut | discovered | area | 8 | 20,090 |
-| 11 | Kedai Penuh Nikmat | discovered | landmark | 7 | 417,054 |
-| 12 | Obihiro Nikudon | discovered | area | 7 | 203,067 |
-| 13 | Love Cheese | discovered | area | 6 | 1,183,576 |
-| 14 | Echigoya Ramen | discovered | landmark | 6 | 418,974 |
-| 15 | Ayam Renald | discovered | landmark | 6 | 417,536 |
+| 1 | Bakmi Piring | discovered | area | 14 | 439,493 |
+| 2 | Little Salt Bread | osm | osm | 11 | 631,756 |
+| 3 | Uma Oma Cafe | discovered | area | 9 | 425,337 |
+| 4 | Mie Ayam Baso Dondon | discovered | landmark | 8 | 621,217 |
+| 5 | Mack's Creamery | osm | osm | 8 | 473,036 |
+| 6 | Butter Baby | osm | osm | 8 | 441,394 |
+| 7 | Filosofi Kopi Melawai | discovered | area | 8 | 140,772 |
+| 8 | Artirasa | discovered | area | 7 | 1,310,324 |
+| 9 | Love Cheese | discovered | area | 7 | 1,195,281 |
+| 10 | Kedai Penuh Nikmat | discovered | landmark | 7 | 425,553 |
+| 11 | Echigoya Ramen | discovered | landmark | 7 | 422,197 |
+| 12 | Ayam Renald | discovered | area | 7 | 422,073 |
+| 13 | Obihiro Nikudon | discovered | area | 7 | 225,517 |
+| 14 | Suasana Kopi | discovered | landmark | 7 | 5,763 |
+| 15 | OO Donut | discovered | area | 6 | 476,464 |
